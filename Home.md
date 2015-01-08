@@ -9,7 +9,3 @@ Our team is made up of three members from Tsinghua University - Chen Qiao from S
 3. 1Wei Leiyan - is responsible for marketing research, demand analysis, documenting, presentation and assisting programming.
 
 The assignment above is just a rough scheme and much communication and discussions need to be done among members to schedule the whole project.
-
-
-----
-
